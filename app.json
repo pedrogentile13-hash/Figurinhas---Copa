@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Figurinhas Copa 2026",
+    "slug": "figurinhas-copa-2026",
+    "version": "1.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.figurinhas.copa2026"
+    },
+    "android": {
+      "package": "com.figurinhas.copa2026",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "figurinhas-copa-2026",
+    "plugins": [
+      [
+        "expo-barcode-scanner",
+        {
+          "cameraPermission": "Permissão para escanear QR codes"
+        }
+      ]
+    ]
+  }
+}
